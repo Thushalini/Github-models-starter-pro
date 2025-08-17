@@ -85,4 +85,4 @@ function getImageDataUrl(imageFile, imageFormat) {
 // Execute the main function and handle any errors that occur
 main().catch((err) => {
   console.error("The sample encountered an error:", err);
-});
+}); 
